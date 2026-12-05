@@ -87,3 +87,4 @@ stow -d ~/.dotfile/misc -t ~/.config/fcitx5 fcitx5
 rsync -a --ignore-existing "$rime_stage/cn_dicts/" ~/.dotfile/misc/rime/cn_dicts/
 # modify sync config: ~/.local/share/fcitx5/rime/installation.yaml
 # Tip: sync rime user data via gui, checkout config from other branch before sync dotfile
+# import BetterCmdTab config

@@ -1,0 +1,37 @@
+{
+  "appExceptions" : [
+    {
+      "bundleID" : "com.apple.finder",
+      "hide" : "whenNoWindows",
+      "ignore" : "never"
+    }
+  ],
+  "applicationsOnly" : false,
+  "currentSpaceOnly" : false,
+  "expandBrowserTabsAsWindows" : false,
+  "expandTabsAsWindows" : true,
+  "experimentalInstantSpaceSwitch" : false,
+  "experimentalLivePreviews" : true,
+  "experimentalSwipeTrigger" : false,
+  "experimentalUnreadBadges" : false,
+  "hapticOnCommit" : false,
+  "hideFromScreenSharing" : false,
+  "hoverActionsEnabled" : false,
+  "instantSpaceSwitch" : false,
+  "layoutMode" : "windowPreview",
+  "letterHintsEnabled" : false,
+  "livePreviews" : true,
+  "nextScopedShortcutID" : 1,
+  "panelOpacity" : 100,
+  "panelScalePercent" : 70,
+  "scopedShortcutList" : [
+
+  ],
+  "showHiddenApps" : false,
+  "showMinimizedWindows" : false,
+  "showUnreadBadges" : false,
+  "showWindowlessApps" : false,
+  "spaceScope" : "allSpaces",
+  "stayOpenOnRelease" : false,
+  "vimNavigationEnabled" : true
+}

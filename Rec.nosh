@@ -64,6 +64,8 @@ ln -s ~/.dotfile/misc/karabiner/complex_modifications ~/.config/karabiner/assets
 ## misc                              ##
 #######################################
 
+# open-logi
+ln -s ~/.dotfile/misc/open-logi/config.toml ~/.config/openlogi/config.toml
 # ghosty
 mkdir -p ~/.config/ghostty/
 ln -s ~/.dotfile/shell/ghostty ~/.config/ghostty/config

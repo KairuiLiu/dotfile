@@ -113,3 +113,7 @@ misc/ranger/**/__pycache__/
 
 keep_local
 .DS_Store
+
+misc/open-logi/*.lock
+misc/open-logi/*.backup.*
+misc/open-logi/*.bak
